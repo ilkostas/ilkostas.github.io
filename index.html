@@ -735,9 +735,8 @@ document.querySelectorAll('section[id]').forEach(s => spy.observe(s));
 (function(){
   const track = document.getElementById('mtrack');
   if (!track) return;
-  const skills = ['Python','LightGBM','Monte Carlo','Black-Scholes',
-    'Bloomberg Terminal','Options & swaps','Market making',
-    'Avellaneda-Stoikov','Ornstein-Uhlenbeck','QLIKE','HAR','Realized vol'];
+  const skills = ['Python','R','SQL','AWS','Git','Bloomberg Terminal',
+    'DCF valuation','Backtesting','Volatility trading','Yield curves'];
   const html = skills.map(s => '<span class="chip">' + s + '</span>').join('');
   track.innerHTML = html + html;
 })();
