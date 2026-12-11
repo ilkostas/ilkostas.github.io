@@ -528,17 +528,6 @@ dialog.shot img{display:block; width:100%; height:auto; border-radius:16px}
         </article>
 
         <article class="pcard">
-          <span class="tag">Research · Crypto Derivatives</span>
-          <h3>Prediction Markets Fair-Value Engine</h3>
-          <ul>
-            <li><strong>What it is:</strong> A fair-value engine for 15-minute crypto Up/Down markets. They settle on the last 60-second average versus the window open. It prices them in real time with a Gaussian CDF: <strong>P(Up) = Φ((spot − open) / (σ × time left))</strong> — how far price is from the open, given vol and time left, as a probability from 0 to 1.</li>
-            <li><strong>How it prices them:</strong> Volatility is the main source of edge. Instead of a trailing average, a LightGBM model trained on ~2.1M rows of 1-minute BTC/ETH/SOL/XRP data (~5 years, 73 features) forecasts the next 15 minutes of volatility once a minute. Trees spit vol, not direction; every second the same formula turns that into P(Up).</li>
-            <li><strong>What it also gives you:</strong> A live trading terminal that pulls second-by-second prices from several exchanges (Polymarket, Coinbase, Binance) and shows fair value on screen [P(Up) in the top right] for fast decisions. — <a class="lnk" href="prediction-terminal.png" data-shot="terminal-shot">terminal</a></li>
-          </ul>
-          <a class="lnk" href="https://github.com/ilkostas/prediction-markets-fair-value-engine#tools-and-infrastructure" target="_blank" rel="noopener noreferrer">View the project</a>
-        </article>
-
-        <article class="pcard">
           <span class="tag">Library · Derivatives</span>
           <h3>Lookback Options Pricing Library</h3>
           <ul>
@@ -568,6 +557,17 @@ dialog.shot img{display:block; width:100%; height:auto; border-radius:16px}
             <li><strong>What I built:</strong> A full trading research stack from scratch, including a market-making strategy (Avellaneda-Stoikov with inventory control), options pricing (Black-Scholes and Monte Carlo simulation over Ornstein-Uhlenbeck models), and statistical-arbitrage basket strategies.</li>
             <li><strong>How I approached it:</strong> Prioritized robustness and avoiding overfitting over chasing short-term backtest performance, all while working under tight 48–72 hour round deadlines.</li>
           </ul>
+        </article>
+
+        <article class="pcard">
+          <span class="tag">Research · Crypto Derivatives</span>
+          <h3>Prediction Markets Fair-Value Engine</h3>
+          <ul>
+            <li><strong>What it is:</strong> A fair-value engine for 15-minute crypto Up/Down markets. They settle on the last 60-second average versus the window open. It prices them in real time with a Gaussian CDF: <strong>P(Up) = Φ((spot − open) / (σ × time left))</strong> — how far price is from the open, given vol and time left, as a probability from 0 to 1.</li>
+            <li><strong>How it prices them:</strong> Volatility is the main source of edge. Instead of a trailing average, a LightGBM model trained on ~2.1M rows of 1-minute BTC/ETH/SOL/XRP data (~5 years, 73 features) forecasts the next 15 minutes of volatility once a minute. Trees spit vol, not direction; every second the same formula turns that into P(Up).</li>
+            <li><strong>What it also gives you:</strong> A live trading terminal that pulls second-by-second prices from several exchanges (Polymarket, Coinbase, Binance) and shows fair value on screen [P(Up) in the top right] for fast decisions. — <a class="lnk" href="prediction-terminal.png" data-shot="terminal-shot">terminal</a></li>
+          </ul>
+          <a class="lnk" href="https://github.com/ilkostas/prediction-markets-fair-value-engine#tools-and-infrastructure" target="_blank" rel="noopener noreferrer">View the project</a>
         </article>
 
         <div class="hend">End of book — keep scrolling</div>
